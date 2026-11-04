@@ -1,188 +1,237 @@
-name,code
-Afghanistan,AF
-Albania,AL
-Algeria,DZ
-American Samoa,AS
-Andorra,AD
-Angola,AO
-Anguilla,AI
-Antigua and Barbuda,AG
-Argentina,AR
-Armenia,AM
-Azerbaijan,AZ
-Bahamas,BS
-Bahrain,BH
-Bangladesh,BD
-Barbados,BB
-Belarus,BY
-Belize,BZ
-Benin,BJ
-Bermuda,BM
-Bhutan,BT
-Bolivia,BO
-Bosnia and Herzegovina,BA
-Botswana,BW
-Brazil,BR
-British Indian Ocean Territory,IO
-Brunei Darussalam,BN
-Burkina Faso,BF
-Burundi,BI
-Cambodia,KH
-Cameroon,CM
-Canada,CA
-Cape Verde,CV
-Cayman Islands,KY
-Central African Republic,CF
-Chad,TD
-Chile,CL
-China,CN
-Christmas Island,CX
-Cocos (Keeling) Islands,CC
-Colombia,CO
-Comoros,KM
-Congo (Republic),CG
-Congo (DRC),CD
-Cook Islands,CK
-Costa Rica,CR
-Côte d'Ivoire,CI
-Djibouti,DJ
-Dominica,DM
-Dominican Republic,DO
-Ecuador,EC
-Egypt,EG
-El Salvador,SV
-Equatorial Guinea,GQ
-Eritrea,ER
-Ethiopia,ET
-Eswatini,SZ
-Falkland Islands (Malvinas),FK
-Faroe Islands,FO
-Fiji,FJ
-Gabon,GA
-Gambia,GM
-Georgia,GE
-Ghana,GH
-Gibraltar,GI
-Grenada,GD
-Guam,GU
-Guatemala,GT
-Guernsey,GG
-Guinea,GN
-Guinea-Bissau,GW
-Guyana,GY
-Haiti,HT
-Heard Island and Mcdonald Islands,HM
-Honduras,HN
-Hong Kong,HK
-India,IN
-Indonesia,ID
-Isle of Man,IM
-Israel,IL
-Jamaica,JM
-Japan,JP
-Jersey,JE
-Jordan,JO
-Kazakhstan,KZ
-Kenya,KE
-Kiribati,KI
-South Korea,KR
-Kuwait,KW
-Kyrgyzstan,KG
-Kosovo,XK
-Laos,LA
-Lesotho,LS
-Liberia,LR
-Libyan Arab Jamahiriya,LY
-Macao,MO
-North Macedonia,MK
-Madagascar,MG
-Malawi,MW
-Malaysia,MY
-Maldives,MV
-Mali,ML
-Marshall Islands,MH
-Mauritania,MR
-Mauritius,MU
-Mexico,MX
-Micronesia, Federated States of,FM
-Moldova, Republic of,MD
-Monaco,MC
-Mongolia,MN
-Monserrat,MS
-Morocco,MA
-Mozambique,MZ
-Myanmar (Burma),MM
-Namibia,NA
-Nauru,NR
-Nepal,NP
-New Zealand,NZ
-Nicaragua,NI
-Niger,NE
-Nigeria,NG
-Niue,NU
-Norfolk Island,NF
-Northern Mariana Islands,MP
-Oman,OM
-Pakistan,PK
-Palau,PW
-Panama,PA
-Papua New Guinea,PG
-Paraguay,PY
-Peru,PE
-Philippines,PH
-Pitcairn Islands,PN
-Puerto Rico,PR
-Qatar,QA
-Romania,RO
-Rwanda,RW
-Saint Helena,SH
-Saint Kitts and Nevis,KN
-Saint Lucia,LC
-Saint Vincent and the Grenadines,VC
-Samoa,WS
-San Marino,SM
-São Tomé and Príncipe,ST
-Saudi Arabia,SA
-Senegal,SN
-Montenegro,ME
-Serbia,RS
-Seychelles,SC
-Sierra Leone,SL
-Singapore,SG
-Solomon Islands,SB
-Somalia,SO
-South Africa,ZA
-South Georgia and the South Sandwich Islands,GS
-Sri Lanka,LK
-South Sudan,SS
-Suriname,SR
-Taiwan, Province of China,TW
-Tajikistan,TJ
-Tanzania, United Republic of,TZ
-Thailand,TH
-Timor-Leste,TL
-Togo,TG
-Tokelau,TK
-Tonga,TO
-Trinidad and Tobago,TT
-Tunisia,TN
-Turkmenistan,TM
-Turks and Caicos Islands,TC
-Tuvalu,TV
-Uganda,UG
-Ukraine,UA
-United Arab Emirates,AE
-United Kingdom,GB
-United States,US
-United States Minor Outlying Islands,UM
-Uruguay,UY
-Uzbekistan,UZ
-Vanuatu,VU
-Venezuela,VE
-Vietnam,VN
-Virgin Islands, British,VG
-Virgin Islands, U.S.,VI
-Western Sahara,EH
-Yemen,YE
-Zambia,ZM
-Zimbabwe,ZW
+country code, country name
+AE, United Arab Emirates
+AF, Afghanistan
+AG, Antigua and Barbuda
+AL, Albania
+AM, Armenia
+AO, Angola
+AR, Argentina
+AS, American Samoa
+AU, Australia
+AZ, Azerbaijan
+BA, Bosnia and Herzegovina
+BB, Barbados
+BD, Bangladesh
+BH, Bahrain
+BI, Burundi
+BJ, Benin
+BN, Brunei Darussalam
+BO, Bolivia
+BR, Brazil
+BS, Bahamas
+BT, Bhutan
+BW, Botswana
+BZ, Belize
+CA, Canada
+CD, Congo (Democratic Republic)
+CF, Central African Republic
+CG, Congo
+CI, Côte d'Ivoire
+CM, Cameroon
+CO, Colombia
+CR, Costa Rica
+CV, Cabo Verde
+DJ, Djibouti
+DM, Dominica
+DO, Dominican Republic
+DZ, Algeria
+EC, Ecuador
+EG, Egypt
+ET, Ethiopia
+FJ, Fiji
+FM, Micronesia
+FO, Faroe Islands
+GA, Gabon
+GD, Grenada
+GE, Georgia
+GH, Ghana
+GM, Gambia
+GN, Guinea
+GQ, Equatorial Guinea
+GT, Guatemala
+GU, Guam
+GW, Guinea-Bissau
+GY, Guyana
+HN, Honduras
+HT, Haiti
+KE, Kenya
+KG, Kyrgyzstan
+KH, Cambodia
+KM, Comoros
+KN, Saint Kitts and Nevis
+KR, South Korea
+KW, Kuwait
+KZ, Kazakhstan
+LA, Laos
+LS, Lesotho
+LK, Sri Lanka
+LR, Liberia
+LY, Libya
+MA, Morocco
+MD, Moldova
+ME, Montenegro
+MG, Madagascar
+MH, Marshall Islands
+MK, North Macedonia
+ML, Mali
+MM, Myanmar
+MN, Mongolia
+MP, Northern Mariana Islands
+MR, Mauritania
+MU, Mauritius
+MV, Maldives
+MW, Malawi
+MX, Mexico
+MY, Malaysia
+MZ, Mozambique
+NA, Namibia
+NE, Niger
+NG, Nigeria
+NI, Nicaragua
+NP, Nepal
+NZ, New Zealand
+OM, Oman
+PA, Panama
+PE, Peru
+PG, Papua New Guinea
+PH, Philippines
+PK, Pakistan
+PY, Paraguay
+QA, Qatar
+RS, Serbia
+RW, Rwanda
+SA, Saudi Arabia
+SB, Solomon Islands
+SC, Seychelles
+SG, Singapore
+SN, Senegal
+SO, Somalia
+SR, Suriname
+SS, South Sudan
+ST, São Tomé and Príncipe
+SV, El Salvador
+SZ, Eswatini
+TD, Chad
+TG, Togo
+TH, Thailand
+TJ, Tajikistan
+TL, Timor-Leste
+TN, Tunisia
+TO, Tonga
+TR, Turkey
+TT, Trinidad and Tobago
+TW, Taiwan
+TZ, Tanzania
+UA, Ukraine
+UG, Uganda
+UY, Uruguay
+UZ, Uzbekistan
+VC, Saint Vincent and the Grenadines
+VE, Venezuela
+VI, Virgin Islands (U.S.)
+VN, Vietnam
+VU, Vanuatu
+WS, Samoa
+XK, Kosovo
+YE, Yemen
+ZA, South Africa
+ZM, Zambia
+ZW, Zimbabwe
+JP, Japan
+IN, India
+US, United States
+AX, Åland Islands
+AD, Andorra
+AI, Anguilla
+AW, Aruba
+AT, Austria
+JE, Jersey
+BM, Bermuda
+BQ, Bonaire, Sint Eustatius and Saba
+BG, Bulgaria
+BF, Burkina Faso
+CL, Chile
+CK, Cook Islands
+HR, Croatia
+CW, Curaçao
+CY, Cyprus
+DK, Denmark
+EE, Estonia
+FK, Falkland Islands
+FI, Finland
+GF, French Guiana
+DE, Germany
+GB, United Kingdom
+GR, Greece
+GL, Greenland
+GG, Guernsey
+HU, Hungary
+IS, Iceland
+ID, Indonesia
+IO, British Indian Ocean Territory
+IE, Ireland
+IM, Isle of Man
+IL, Israel
+IT, Italy
+JM, Jamaica
+KI, Kiribati
+LV, Latvia
+LI, Liechtenstein
+LT, Lithuania
+LU, Luxembourg
+MT, Malta
+MQ, Martinique
+YT, Mayotte
+JO, Jordan
+MC, Monaco
+NR, Nauru
+NL, Netherlands
+NO, Norway
+PW, Palau
+PM, Saint Pierre and Miquelon
+PT, Portugal
+RE, Réunion
+RO, Romania
+BL, Saint Barthélemy
+NC, New Caledonia
+SH, Saint Helena
+SI, Slovenia
+SK, Slovakia
+SX, Sint Maarten
+CH, Switzerland
+TM, Turkmenistan
+VG, Virgin Islands (British)
+MF, Saint Martin
+TV, Tuvalu
+TC, Turks and Caicos Islands
+SL, Sierra Leone
+ES, Spain
+BE, Belgium
+KY, Cayman Islands
+CN, China
+CX, Christmas Island
+CZ, Czechia
+ER, Eritrea
+CC, Cocos (Keeling) Islands
+TF, French Southern Territories
+GP, Guadeloupe
+GI, Gibraltar
+HK, Hong Kong
+MO, Macao
+MS, Montserrat
+AN, Netherlands Antilles
+NU, Niue
+BV, Bouvet Island
+SJ, Svalbard and Jan Mayen
+GS, South Georgia and the South Sandwich Islands
+SE, Sweden
+SM, San Marino
+TK, Tokelau
+PL, Poland
+UM, United States Minor Outlying Islands
+PN, Pitcairn Islands
+NF, Norfolk Island
+VA, Vatican City
+WF, Wallis and Futuna
+EH, Western Sahara
+HM, Heard Island and McDonald Islands

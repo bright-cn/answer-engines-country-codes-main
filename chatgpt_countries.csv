@@ -1,18 +1,18 @@
 Country Code,Country
+AD,Andorra
 AE,United Arab Emirates
 AF,Afghanistan
 AG,Antigua And Barbuda
 AI,Anguilla
 AL,Albania
 AM,Armenia
-AN,Netherlands Antilles
 AO,Angola
 AR,Argentina
 AS,American Samoa
 AT,Austria
 AU,Australia
 AW,Aruba
-AX,Aland Islands
+AX,Åland Islands
 AZ,Azerbaijan
 BA,Bosnia And Herzegovina
 BB,Barbados
@@ -23,20 +23,16 @@ BG,Bulgaria
 BH,Bahrain
 BI,Burundi
 BJ,Benin
-BL,Saint Barthelemy
 BM,Bermuda
 BN,Brunei
 BO,Bolivia
-BQ,Bonaire (Caribbean Netherlands)
+BQ,Bonaire, Sint Eustatius And Saba
 BR,Brazil
 BS,Bahamas
 BT,Bhutan
-BV,Bouvet Island
 BW,Botswana
-BY,Belarus
 BZ,Belize
 CA,Canada
-CC,Cocos (Keeling) Islands
 CD,Democratic Republic Of Congo (Zaire)
 CF,Central African Republic
 CG,Congo
@@ -45,14 +41,11 @@ CI,Cote D'Ivoire (Ivory Coast)
 CK,Cook Islands
 CL,Chile
 CM,Cameroon
-CN,China
 CO,Colombia
 CR,Costa Rica
 CV,Cape Verde
-CW,Curacao
-CX,Christmas Island
+CW,Curaçao
 CY,Cyprus
-CZ,Czech Republic
 DE,Germany
 DJ,Djibouti
 DK,Denmark
@@ -62,12 +55,11 @@ DZ,Algeria
 EC,Ecuador
 EE,Estonia
 EG,Egypt
-EH,Western Sahara
 ES,Spain
 ET,Ethiopia
 FI,Finland
 FJ,Fiji
-FK,Falkland Islands (Malvinas)
+FK,Falkland Islands
 FM,Micronesia
 FO,Faroe Islands
 FR,France
@@ -76,6 +68,7 @@ GB,Great Britain
 GD,Grenada
 GE,Georgia
 GF,French Guiana
+GG,Guernsey
 GH,Ghana
 GI,Gibraltar
 GL,Greenland
@@ -84,12 +77,10 @@ GN,Guinea
 GP,Guadeloupe
 GQ,Equatorial Guinea
 GR,Greece
-GS,South Georgia And South Sandwich Islands
 GT,Guatemala
 GU,Guam
 GW,Guinea-Bissau
 GY,Guyana
-HM,Heard Island and McDonald Islands
 HN,Honduras
 HR,Croatia (Hrvatska)
 HT,Haiti
@@ -97,19 +88,17 @@ HU,Hungary
 ID,Indonesia
 IE,Ireland
 IL,Israel
-IM,Isle of Man
+IM,Isle Of Man
 IN,India
-IO,British Indian Ocean Territory
 IS,Iceland
 IT,Italy
-JE,Bailiwick of Jersey
+JE,Jersey
 JM,Jamaica
 JO,Jordan
 JP,Japan
 KE,Kenya
 KG,Kyrgyzstan
 KH,Cambodia
-KI,Kiribati
 KM,Comoros
 KN,Saint Kitts And Nevis
 KR,South Korea
@@ -130,17 +119,16 @@ MA,Morocco
 MC,Monaco
 MD,Moldova
 ME,Montenegro
-MF,Saint Martin
+MF,Saint Martin (French Part)
 MG,Madagascar
 MH,Marshall Islands
 MK,Macedonia
 ML,Mali
 MM,Myanmar (Burma)
 MN,Mongolia
-MO,Macau
 MP,Northern Mariana Islands
 MQ,Martinique
-MS,Montserrat
+MR,Mauritania
 MT,Malta
 MU,Mauritius
 MV,Maldives
@@ -148,17 +136,14 @@ MW,Malawi
 MX,Mexico
 MY,Malaysia
 MZ,Mozambique
-NA,Namibia
 NC,New Caledonia
 NE,Niger
-NF,Norfolk Island
 NG,Nigeria
 NI,Nicaragua
 NL,Netherlands
 NO,Norway
 NP,Nepal
 NR,Nauru
-NU,Niue
 NZ,New Zealand
 OM,Oman
 PA,Panama
@@ -168,26 +153,20 @@ PG,Papua New Guinea
 PH,Philippines
 PK,Pakistan
 PL,Poland
-PM,Saint Pierre and Miquelon
-PN,Pitcairn
 PR,Puerto Rico
 PT,Portugal
 PW,Palau
-PY,Paraguay
 QA,Qatar
 RE,Réunion
 RO,Romania
 RS,Serbia
-RU,Russia
 RW,Rwanda
 SA,Saudi Arabia
 SB,Solomon Islands
 SC,Seychelles
 SE,Sweden
 SG,Singapore
-SH,Saint Helena
 SI,Slovenia
-SJ,Svalbard and Jan Mayen
 SK,Slovak Republic
 SL,Sierra Leone
 SM,San Marino
@@ -201,32 +180,30 @@ SX,Sint Maarten (Dutch part)
 SZ,Swaziland
 TC,Turks And Caicos Islands
 TD,Chad
-TF,French Southern Territories
 TG,Togo
 TH,Thailand
 TJ,Tajikistan
-TK,Tokelau
 TL,Timor-Leste
 TM,Turkmenistan
 TN,Tunisia
 TO,Tonga
 TR,Turkey
 TT,Trinidad And Tobago
+TV,Tuvalu
 TW,Taiwan
 TZ,Tanzania
 UA,Ukraine
 UG,Uganda
-UM,United States Minor Outlying Islands
 US,United States
 UY,Uruguay
 UZ,Uzbekistan
+VA,Vatican City (Holy See)
 VC,Saint Vincent And The Grenadines
-VE,Venezuela
-VG,Virgin Islands (British)
-VI,Virgin Islands (US)
+VG,British Virgin Islands
+VI,U.S. Virgin Islands
 VN,Vietnam
 VU,Vanuatu
-WF,Wallis And Futuna Islands
+WF,Wallis And Futuna
 WS,Western Samoa
 XK,Kosovo
 YE,Yemen
@@ -234,4 +211,3 @@ YT,Mayotte
 ZA,South Africa
 ZM,Zambia
 ZW,Zimbabwe
-
